@@ -3,3 +3,68 @@
 body {
   font-family: "Roboto", sans-serif;
 }
+
+.header,
+.hero,
+.footer {
+  background-color: #1F2937;
+  color: #f9faf8;
+}
+
+.logo {
+  font-size: 24px;
+  color: #f9faf8;
+}
+
+a {
+  text-decoration: none;
+  color: #f9faf8;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.hero-title {
+  font-size: 48px;
+  font-weight: 900;
+  color: #f9faf8;
+}
+
+.hero-text {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+button,
+.action {
+  background-color: #3882f6;
+  color: #f9faf8;
+}
+
+.info-title {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 900;
+}
+
+.info-text {
+  color: #bdbfc3;
+}
+
+.quote {
+  background-color: #e5e7eb;
+}
+
+.quote-text {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300px;
+  font-style: italic;
+}
+
+.name {
+  font-weight: bold;
+}
