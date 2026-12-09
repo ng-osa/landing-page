@@ -189,7 +189,7 @@ ul {
 
 /* Start of Quote */
 .q-container {
-  width: 700px;
+  width: 717px;
   display: flex;
   flex-direction: column;
   padding: 100px;
@@ -206,7 +206,7 @@ ul {
 .quote-text {
   font-size: 36px;
   color: #1f2937;
-  font-weight: 300px;
+  font-weight: 300;
   font-style: italic;
 }
 
